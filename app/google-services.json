@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "402641757766",
+    "project_id": "zenstar-final",
+    "storage_bucket": "zenstar-final.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:402641757766:android:eaa5afec3b1bbcaadf8c47",
+        "android_client_info": {
+          "package_name": "com.zenstar.astro_app_zenstar"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCiw9RoK3FASkqovyaiotf6Ln5FnCsowqY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
